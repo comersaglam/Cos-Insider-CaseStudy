@@ -2,7 +2,7 @@
 # One image, both binaries (ADR 0004, 0019). Build: docker build -t notifications .
 
 # The build stage has the Go toolchain; nothing of it reaches the final image. The tag matches go.mod.
-FROM golang:1.27.4-alpine AS build
+FROM golang:1.27.5-alpine AS build
 WORKDIR /src
 
 # Dependencies first, so editing code does not download them again.
